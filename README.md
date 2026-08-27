@@ -3,8 +3,7 @@
 Computer Science student at King Abdulaziz University · KAUST Academy scholar ·
 Summer 2026 research intern, Data Sciences Institute, University of Toronto.
 
-I build machine-learning pipelines and small, finished software — measured,
-tested, and honest about limitations.
+I build machine-learning pipelines and small, finished software
 
 ## Research
 
