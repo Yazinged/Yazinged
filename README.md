@@ -30,7 +30,7 @@ my real review history and write cards back.
 may take ~1 min to wake) — audience Q&A for live events. Server-authoritative state over WebSockets, semantic duplicate
 merging, QR-code join, moderator console.
 
-**[EventDesk](https://github.com/Yazinged/eventdesk)** — bilingual
+**[EventDesk - WIP](https://github.com/Yazinged/eventdesk)** — bilingual
 (Arabic/English) document-grounded help-desk bot in ~170 lines. Character
 n-gram retrieval, statistical z-score refusal, works fully offline.
 Measured: 18/18 answers cited correctly, 2/2 off-topic refused.
